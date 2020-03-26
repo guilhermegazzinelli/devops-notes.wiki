@@ -25,7 +25,7 @@ The last step is to restart docker to apply confs: `sudo service docker restart`
 ### Secure way
 View: [Protect the Docker daemon socket](https://docs.docker.com/engine/security/https/)
 
-## 2 - Enable DOKER Api communication.
+## 2 - Add Endpoint to Portainer.
  
  Add endpoint to Portainer
 
